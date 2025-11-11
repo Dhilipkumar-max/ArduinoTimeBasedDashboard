@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arduino Ultrasonic Radar Dashboard - 20-Second Detection Interval</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Arduino Time-Based Radar Dashboard - 20-Second Detection Interval</h1>
+        </header>
+        
+        <div class="control-panel">
+            <h2>Controls</h2>
+            <div class="buttons">
+                <button id="connectBtn" class="btn connect">🔌 Connect Arduino</button>
+                <button id="disconnectBtn" class="btn disconnect">🔌 Disconnect Arduino</button>
+                <button id="startBtn" class="btn start">▶ Start Data Collection</button>
+                <button id="stopBtn" class="btn stop">⏹ Stop Data Collection</button>
+                <button id="clearBtn" class="btn clear">🗑 Clear Data</button>
+            </div>
+        </div>
+        
+        <div class="info-panel">
+            <h2>Live Information</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <span class="label">Arduino:</span>
+                    <span id="connectionLabel" class="value disconnected">Disconnected</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Time:</span>
+                    <span id="timeLabel" class="value">--:--:--</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Distance:</span>
+                    <span id="distanceLabel" class="value">-- cm</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Status:</span>
+                    <span id="statusLabel" class="value">Ready</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Data Points:</span>
+                    <span id="countLabel" class="value">0</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Port:</span>
+                    <span id="portLabel" class="value">None</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="graph-container">
+            <h2>Distance Over Time</h2>
+            <canvas id="graphCanvas" width="1100" height="400"></canvas>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
